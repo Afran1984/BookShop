@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-      <h1>Wellcome</h1>
+      <h1>Book Shelf</h1>
     </>
   )
 }
