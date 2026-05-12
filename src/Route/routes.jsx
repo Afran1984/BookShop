@@ -8,7 +8,7 @@ import Home from "../pages/Home/Home";
   {
     path: "/",
     Component: Root,
-    errorElement: ErrorPage,
+    errorElement: <ErrorPage/>,
     children: [
 
       {
